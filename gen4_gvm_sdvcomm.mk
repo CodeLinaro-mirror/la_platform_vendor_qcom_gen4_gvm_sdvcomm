@@ -19,3 +19,7 @@ KERNEL_MODULES_OUT := out/target/product/$(PRODUCT_DEVICE)/$(KERNEL_MODULES_INST
 # TARGET_HAS_GENERIC_KERNEL_HEADERS := true
 # Set the system.prop files to that of the inherited product plus the new product. Alternatively, the system.prop file can be copied over
 
+#Customization Variables
+TARGET_ENABLE_AIS_CUST    := true
+TARGET_ENABLE_AIS_CUST_RN := true
+
