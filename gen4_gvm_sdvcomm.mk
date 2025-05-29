@@ -23,3 +23,7 @@ KERNEL_MODULES_OUT := out/target/product/$(PRODUCT_DEVICE)/$(KERNEL_MODULES_INST
 TARGET_ENABLE_AIS_CUST    := true
 TARGET_ENABLE_AIS_CUST_RN := true
 
+# Enable device specific rro
+PRODUCT_PACKAGES += FrameworksResAutoTarget_Vendor_cdc
+PRODUCT_PACKAGES += CarServiceResAutoTarget_Vendor_cdc
+DISABLE_MUMD := true
